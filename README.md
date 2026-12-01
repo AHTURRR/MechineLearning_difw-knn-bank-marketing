@@ -127,6 +127,9 @@ python src/08_comparative_analysis_ablation.py
 
 # Tahap 09: Explainability with LIME & Final Research Conclusions
 python src/09_explainability_lime_conclusions.py
+
+# Tahap 10 (Tambahan Master Document): Kalibrasi Probabilitas & Pembanding Eksternal (LR, DT, RF, SVM, GBDT)
+python src/10_external_comparators_and_calibration.py
 ```
 
 ### 4. Membuka Notebook Interaktif (`.ipynb`)
