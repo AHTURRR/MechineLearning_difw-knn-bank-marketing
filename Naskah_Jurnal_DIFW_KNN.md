@@ -133,12 +133,12 @@ Penelitian ini membuktikan bahwa penggabungan **jarak campuran berbasis kuantil 
 ## Daftar Pustaka
 
 1. Moro, S., Cortez, P., & Rita, P. (2014). A data-driven approach to predict the success of bank telemarketing. *Decision Support Systems*, 62, 22–31. https://doi.org/10.1016/j.dss.2014.03.001
-2. Koumétio, C. S. T., & Toulni, H. (2021). Improving KNN Model for Direct Marketing Prediction in Smart Cities. Springer. https://doi.org/10.1007/978-3-030-72065-0_7
-3. Yu, L., & Huo, L. (2022). Classification of Imbalanced Data Set in Financial Field Based on Combined Algorithm. *Computational Intelligence and Neuroscience*. https://doi.org/10.1155/2022/1839204
-4. Faizan, M., & Mohammad, N. (2025). Metaheuristic Algorithms for Feature Selection (2014–2024). *IJAMC*. https://doi.org/10.4018/IJAMC.397402
-5. Yusof, N., & Fajila, M. N. F. (2026). Conditional Tabular GAN-Based Synthetic Data Generation for Model Generalisation Improvement. *JICT*, 25(1). https://doi.org/10.32890/jict2026.25.1.1
+2. Koumetio Tekouabou, C. S., & Toulni, H. (2021). Improving KNN model for direct marketing prediction in smart cities. In *Machine Intelligence and Data Analytics for Sustainable Future Smart Cities* (Book Chapter), Springer. https://doi.org/10.1007/978-3-030-72065-0_7
+3. Yu, T., & Huo, Y. (2022). Classification of imbalanced data set in financial field based on combined algorithm. *Discrete Dynamics in Nature and Society*, 2022, 1839204. https://doi.org/10.1155/2022/1839204
+4. Faizan, M., & Mohammad, M. A. (2025). Metaheuristic algorithms for feature selection (2014–2024). *International Journal of Applied Metaheuristic Computing (IJAMC)*, 16(1), 1–23. https://doi.org/10.4018/IJAMC.397402
+5. Yusof, Y., & Fajila, F. (2026). Conditional tabular generative adversarial network-based synthetic data generation for model generalisation improvement. *Journal of Information and Communication Technology (JICT)*, 25(1). https://doi.org/10.32890/jict2026.25.1.1
 6. Zhang, S. (2020). Cost-sensitive classification with k-nearest neighbors. *Neurocomputing*, 391, 234–242.
-7. Liu, W., & Chawla, S. (2011). Class confidence weighted kNN algorithms for imbalanced data sets. *PAKDD*, Springer LNCS, 345–356.
+7. Liu, W., & Chawla, S. (2011). Class confidence weighted kNN algorithms for imbalanced data sets. *Advances in Knowledge Discovery and Data Mining (PAKDD)*, Springer LNCS, 345–356.
 8. Wilson, D. R., & Martinez, T. R. (1997). Improved heterogeneous distance functions. *Journal of Artificial Intelligence Research*, 6, 1–34.
 9. Sun, X., & Xu, W. (2014). Fast implementation of DeLong's algorithm for comparing the areas under correlated receiver operating characteristic curves. *IEEE Signal Processing Letters*, 21(11), 1389–1393.
 10. Ribeiro, M. T., Singh, S., & Guestrin, C. (2016). "Why should I trust you?": Explaining the predictions of any classifier. *Proceedings of the 22nd ACM SIGKDD*, 1135–1144.
